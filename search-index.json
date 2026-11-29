@@ -20,6 +20,26 @@
     "url": "/notes/taste-and-creation-in-ai-era"
   },
   {
+    "id": "product-management-in-ai-era",
+    "title": "AI 時代的產品管理與轉型",
+    "category": "AI筆記",
+    "tags": [
+      "共享大腦",
+      "PM 職能三角",
+      "方向瓶頸效應",
+      "互補式世代團隊",
+      "鋪設牛徑"
+    ],
+    "description": "AI 讓軟體開發的產出成本大幅下降，卻也引發「人人皆為建構者（AI Builder）」的組織混亂。本筆記拆解大型產品團隊在 AI 時代的核心瓶頸——問題從「產能",
+    "quote": "💡AI 讓產出變得廉價，因此團隊的瓶頸不再是划船的速度，而是掌舵的方向。",
+    "action": "🎯C-S-P 法則：以共享脈絡取代下指令、極大化自身長板並找互補夥伴、順著既有工作流外掛導入 AI。",
+    "image": "/images/AI筆記/product-management-in-ai-era.jpg",
+    "date": "2026-11-30",
+    "source_has_timestamps": false,
+    "body": "[核心摘要] AI 讓軟體開發的產出成本大幅下降，卻也引發「人人皆為建構者（AI Builder）」的組織混亂。本筆記拆解大型產品團隊在 AI 時代的核心瓶頸——問題從「產能不足」轉向「方向失焦」，提出透過建立共享大腦、運用PM 職能三角配置人才，以及結合資淺人員的 AI 原生思維與資深人員的品質把關，重塑高決策速度的現代產品管理架構。 [詳細重點整理] 1. 產品經理的核心職責：填補脈絡缺口而非獨攬決策 - 技術細節與邏輯推演：當軟體團隊規模超過 20 至 30 人時，信任與資訊同步機制會開始瓦解，形成「我們與他們」的對立文化。產品經理（PM）的真正價值並非掌控所有決策，而是掌控「決策速度（Decision-making velocity）」。PM 必須主動遠離單純維護 Jira Backlog 的微觀管理，轉而持續向團隊（包含人類與 AI 代理人）注入三種關鍵資訊：客戶脈絡、產品與市場脈絡、商業運作脈絡。當工程師與設計師掌握完整資訊時，便能自主做出高品質的微決策，無須事事等待指令。 - 關鍵概念：共享大腦（Shared Brain） 2. 脈絡共享的實戰機制：從單向交付轉向共同探索",
+    "url": "/notes/product-management-in-ai-era"
+  },
+  {
     "id": "ontology-ai-agent-guardrails",
     "title": "結合本體論與 AI 代理護欄",
     "category": "AI筆記",
