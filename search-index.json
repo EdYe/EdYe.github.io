@@ -1,5 +1,25 @@
 [
   {
+    "id": "scaling-enterprise-ai-beyond-mcp",
+    "title": "企業 AI 擴展：超越 MCP 的平台挑戰",
+    "category": "AI筆記",
+    "tags": [
+      "企業上下文",
+      "MCP連接器",
+      "跨模型評測",
+      "三裁判治理",
+      "操作可逆性"
+    ],
+    "description": "針對企業將 Agentic AI 推向逾萬名員工時「串接越多 MCP 反而越不可靠」的痛點，剖析工具重疊與語意歧義如何迅速侵蝕信任。透過 RBAC 過渡隔離、跨",
+    "quote": "💡不要急著為單一工具加冕成為贏家，而要由平台與領域團隊共同建立一套仲裁法典（Don''t crown a winner, build a code）。",
+    "action": "🎯從真實失敗案例建立 20-50 筆跨模型評測集，並在 CI 攔截新連接器的路由衝突。",
+    "image": "/images/AI筆記/scaling-enterprise-ai-beyond-mcp.jpg",
+    "date": "2026-12-04",
+    "source_has_timestamps": false,
+    "body": "[核心摘要] 針對企業將 Agentic AI 推向逾萬名員工時「串接越多 MCP 反而越不可靠」的痛點，剖析工具重疊與語意歧義如何迅速侵蝕信任。透過 RBAC 過渡隔離、跨模型 CI 回歸評測與「擁有者、證據、直覺」三大裁判機制，搭配風險分級與統一 API 封裝策略，建立平台與領域團隊共治的企業級 AI 擴展架構。 --- [詳細重點整理] 1. 冰山模型與 MCP 連接悖論    - 工具可替換，上下文才是護城河：前沿實驗室（Anthropic、OpenAI、Google Gemini、xAI）與開源權重模型每週都在劇烈迭代，因此採用的 AI 套件與底層執行框架（Agent Harness）僅是可隨時抽換的「冰山一角」。企業真正必須投入心力的核心資產位於水面之下——包含企業上下文（Enterprise Context）、企業級技能（Skills）、MCP 連接器與人機協作（Human-in-the-loop）。   - 串接越多反而越容易選錯：過去財務、行銷與法務各自操作獨立資料庫與專屬 UI，系統雖彼此割裂，但資料邊界極度清晰。導入內部 Agentic 套件並透過 MCP 串聯各",
+    "url": "/notes/scaling-enterprise-ai-beyond-mcp"
+  },
+  {
     "id": "software-architect-mental-models",
     "title": "軟體工程師躍升頂級架構師的心智模型",
     "category": "AI筆記",
