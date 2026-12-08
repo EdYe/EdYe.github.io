@@ -1,5 +1,24 @@
 [
   {
+    "id": "enterprise-ai-tokenomics",
+    "title": "企業 AI 經濟學：Token 只是冰山一角",
+    "category": "AI筆記",
+    "tags": [
+      "成果導向AI經濟學",
+      "總AI成本",
+      "模型白名單治理",
+      "七層Tokenomics堆疊"
+    ],
+    "description": "解析企業 AI 經濟學的核心盲點：Token 僅佔整體 AI 帳單約 25%，真正成本藏在 Harness、上下文圖譜、資料治理、閒置算力與安全防護中。隨企業進",
+    "quote": "💡AI 搶走的不是只會做事的人，而是那些停留在「只算產出、不對齊成果」與「不會善用 AI 放大判斷力」的人；當想法與執行都變得廉價時，決定勝負的是你把算力與時間押注在什麼正確的問題上。",
+    "action": "🎯將每項 AI 支出綁定具體業務成果，並盤點 Token 之外的隱性成本。",
+    "image": "/images/AI筆記/enterprise-ai-tokenomics.png",
+    "date": "2026-12-08",
+    "source_has_timestamps": false,
+    "body": "[核心摘要] 解析企業 AI 經濟學的核心盲點：Token 僅佔整體 AI 帳單約 25%，真正成本藏在 Harness、上下文圖譜、資料治理、閒置算力與安全防護中。隨企業進入 ROI 盤點期，焦點正從「Token 堆疊」轉向「任務與業務成果（Cost per Outcome）」及人力結構重塑，並以七層 Tokenomics 架構為生態提供治理與創業機會。 [詳細重點整理] 1. Token 不是全部：從「Token 狂熱」走向「成果驗證」   - AI 經濟學的第一條鐵律是「別只算 Token」，因為不同模型與任務下的 Token 價值並不相同。2026 年春末前後「Token 最大化（Token Maxing）」的無差別實驗潮逐漸退去，企業正迎來類似早期雲端遷移後的「價值證明（Prove It）」轉折點。   - 評估指標正從單純的 Token 數與「單次任務成本（Cost per Task）」演進至「單一業務成果成本（Cost per Outcome）」與 CFO 關心的營收、上市速度、人力規劃及利潤率影響。   - 關鍵概念：成果導向 AI 經濟學（Outcome-Driven",
+    "url": "/notes/enterprise-ai-tokenomics"
+  },
+  {
     "id": "linkedin-frozen-job-market-ai",
     "title": "AI 時代冷凍就業市場的破局策略",
     "category": "AI筆記",
