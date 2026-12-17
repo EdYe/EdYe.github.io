@@ -1,5 +1,25 @@
 [
   {
+    "id": "copilot-rust-rewrite-agent-discipline",
+    "title": "Stephen Toub 以 AI 代理將 Copilot 重寫為 Rust",
+    "category": "AI筆記",
+    "tags": [
+      "試航規範化",
+      "神諭測試隔離",
+      "先譯後構",
+      "子代理",
+      "內部迴圈"
+    ],
+    "description": "剖析 Microsoft 傑出工程師 Stephen Toub 耗時 14.5 週（約 3 週自身投入工時）、透過 128 筆 PR 將 GitHub Copilot 執行階段以 Rust 重寫",
+    "quote": "💡真正的 AI 工程力不是放任代理一口氣改完整個系統，而是守住不可被篡改的測試基準，在每一次可控的小步變更中把反覆犯錯的經驗變成永久防線。",
+    "action": "🎯依 G-O-L 法則：護欄先行、小步就地且不改神諭測試、加速內部迴圈並將重複失誤固化為規則。",
+    "image": "/images/AI筆記/copilot-rust-rewrite-agent-discipline.jpg",
+    "date": "2026-12-17",
+    "source_has_timestamps": false,
+    "body": "[核心摘要] 剖析 Microsoft 傑出工程師 Stephen Toub 耗時 14.5 週（約 3 週自身投入工時）、透過 128 筆 PR 將 GitHub Copilot 執行階段以 Rust 重寫（產出 832,000 行 Rust）的實戰方法論。揭示 AI 編碼時代真正的工程紀律：前置建置護欄、逐元件就地替換、鎖定端對端測試基準、先翻譯再重構、以子代理分流成本，並強化內部驗證迴圈以防範靜默弱化測試與迴歸。 [詳細重點整理] 1. 前置基建與端到端試航：先搭好護欄再動手遷移    - 開局前兩筆 PR 不急著遷移業務元件，而是先建立 Rust workspace、工具鏈、Lint 規則、CI、建置管線與代理編碼指令，確保代理擁有與人類工程師同等級的開發護欄。    - 接著導入執行階段 Crate、程式碼產生與中斷模式，並先遷移無 I/O、無共用狀態且具備完整測試的純邏輯原語，再以 3 個無副作用輔助函式走完完整提交流程作為試航，把目錄結構、FFI 封裝、測試與審查假設沉澱為後續大型元件複用的規範。    - 關鍵概念：試航規範化 2. 就地替換與測試基準保護：防止代理偷偷",
+    "url": "/notes/copilot-rust-rewrite-agent-discipline"
+  },
+  {
     "id": "software-factory-trigger-loop-mindset",
     "title": "破解軟體工廠迷思：先建高信任迴圈",
     "category": "影片筆記",
