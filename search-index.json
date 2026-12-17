@@ -40,6 +40,26 @@
     "url": "/notes/copilot-rust-rewrite-agent-discipline"
   },
   {
+    "id": "aws-reinvent-2026-data-ai-keynote",
+    "title": "AWS re:Invent 2026 資料與 AI 主題演講",
+    "category": "AI筆記",
+    "tags": [
+      "代理就緒資料庫",
+      "DuckDB",
+      "資料權限",
+      "企業上下文圖譜",
+      "閘道熔斷治理"
+    ],
+    "description": "直擊 AI Agent 困於概念驗證的根本瓶頸：傳統資料基建為人類速度設計，無法支撐機器速度的並發運作。透過重構資料庫（Aurora 分支與群組）、分析與權限層",
+    "quote": "💡AI Agent 的失敗從來不是因為缺乏資料，而是因為缺乏語意；而真正能讓企業全速前進的，不是拔掉煞車，而是先設計好起飛前的檢查清單與緊急停止開關。",
+    "action": "🎯D-C-G 落地法則：資料就緒、語意先行、護欄內建。",
+    "image": "/images/AI筆記/aws-reinvent-2026-data-ai-keynote.jpg",
+    "date": "2026-12-17",
+    "source_has_timestamps": false,
+    "body": "[核心摘要] 直擊 AI Agent 困於概念驗證的根本瓶頸：傳統資料基建為人類速度設計，無法支撐機器速度的並發運作。透過重構資料庫（Aurora 分支與群組）、分析與權限層（DuckDB、Data Grants）並確立「語意上下文（AWS Context）」為核心基建，結合企業級治理護欄，打通 Agent 安全規模化落地的完整架構。 --- [詳細重點整理] 1. 打破「概念驗證牢籠」：資料基建是 Agent 落地的隱形瓶頸    - 運作邏輯與現況落差：根據 Gartner 對超過 2,000 名企業高層與 CIO 的調查，企業的 AI 用例數量雖成長近四倍，但實際生產環境的成功率卻停滯不前。模型與執行框架（Harness）往往吸走所有鎂光燈，真正決定 Agent 能否走出展示階段、進入大規模生產的關鍵，是支撐其運作的底層資料基礎設施。   - 機器速度衝擊舊假設：正如 2009 年雲端運算打破「單機擴展資料庫」假設並催生如今每秒可處理 10 億次請求的 DynamoDB，今日成千上萬個 Agent 以機器速度執行「推理—行動—驗證」迴圈，迫使組織必須從資料庫、分析引擎、語意上下文",
+    "url": "/notes/aws-reinvent-2026-data-ai-keynote"
+  },
+  {
     "id": "software-factory-trigger-loop-mindset",
     "title": "破解軟體工廠迷思：先建高信任迴圈",
     "category": "影片筆記",
