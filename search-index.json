@@ -1,5 +1,25 @@
 [
   {
+    "id": "orca-bots-always-on-agents",
+    "title": "Orca Bots：自架全年無休的數位同事",
+    "category": "影片筆記",
+    "tags": [
+      "Orca Bots",
+      "常駐部署",
+      "憑證隔離",
+      "多Bot協作",
+      "軟體工廠"
+    ],
+    "description": "剖析開源 Orca IDE 內建的代理式（Agentic）bot 系統 Orca Bots 如何打破封閉雲端機器人（如 Grok Bot、ChatGPT）的平台",
+    "quote": "💡別再把 AI 代理當成被鎖在雲端黑盒裡的聊天機器人——給每個代理一張自己的本地辦公桌、一份你隨時能打開編輯的記憶檔，以及一個你隨時能接手的即時 IDE，它才真正成為全年無休的數位同事。",
+    "action": "🎯以 A-S-O 法則建置代理：常駐 VPS 搭配 Tailscale 與 Git Worktree 隔離，劃清記憶與憑證邊界，並輸出高掃讀性的 HTML 儀表板。",
+    "image": "/images/影片筆記/orca-bots-always-on-agents.jpg",
+    "date": "2026-12-24",
+    "source_has_timestamps": true,
+    "body": "[核心摘要] 剖析開源 Orca IDE 內建的代理式（Agentic）bot 系統 Orca Bots 如何打破封閉雲端機器人（如 Grok Bot、ChatGPT）的平台綁定與「卡住只能吵架」的痛點。透過 自架常駐 VPS + Tailscale 私網、Git Worktree 隔離 與 Markdown 本地記憶，實現每月僅 13 美元的全年無休數位同事架構與實戰自動化工作流。 [詳細重點整理] 1. 打破封閉雲端綁定：自備模型、本地大腦與即時 IDE 接管    跳脫展示型陷阱，轉向常駐數位同事：真正具生產力的代理並非用來執行偶發的訂機票展示，而是全年無休追蹤市場、審查 PR 並在夜間產出成果的專屬同事。    逆轉租用雲端機器的結構缺陷：OpenAI Dots 與 Grok Bot（透過 X Premium 訂閱每月 30 美元起）屬於封閉雲端環境，所有 bot 共用同一台機器與登入憑證，且 ChatGPT 將使用者鎖死在單一服務內；當任務卡關時，人類只能對著對話視窗爭論，無法直接介入底層環境。    三位一體的開源優勢：Orca 支援自帶已付費的模型與訂閱（如 Claude",
+    "url": "/notes/orca-bots-always-on-agents"
+  },
+  {
     "id": "andrew-ng-building-ai-agents",
     "title": "吳恩達談打造 AI 代理：紀律與判斷力",
     "category": "影片筆記",
