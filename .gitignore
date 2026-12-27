@@ -19,3 +19,6 @@ graphify-out/.graphify_python
 graphify-out/cost.json
 # Claude Code worktrees
 .claude/worktrees/
+
+# YouTube 字幕工作目錄（含受著作權保護的字幕原文，不進 git）
+/yt-*/
