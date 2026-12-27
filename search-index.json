@@ -1,5 +1,25 @@
 [
   {
+    "id": "orca-bots-own-machine",
+    "title": "Orca Bots：在自己電腦上常駐的 AI 機器人",
+    "category": "影片筆記",
+    "tags": [
+      "Orca Bots",
+      "事件驅動代理",
+      "持久記憶",
+      "Worktree隔離",
+      "最小權限"
+    ],
+    "description": "剖析開源代理應用程式 Orca 推出的 Orca Bots，如何在開發者本機或專屬主機上實現全年無休、具持久記憶與事件驅動的自主運作。相較於雲端綁定單一廠商的代",
+    "quote": "💡真正的自主代理不在於雲端算力有多華麗，而在於能否把記憶留在可控檔案裡、把改動關進隔離工作樹中，並守住權限邊界。",
+    "action": "🎯以 S-I-G 法則導入：收斂記憶邊界、用獨立 Git Worktree 隔離執行，並在開放 Slack／Linear 觸發前降權與控額。",
+    "image": "/images/影片筆記/orca-bots-own-machine.jpg",
+    "date": "2026-12-27",
+    "source_has_timestamps": true,
+    "body": "[核心摘要] 剖析開源代理應用程式 Orca 推出的 Orca Bots，如何在開發者本機或專屬主機上實現全年無休、具持久記憶與事件驅動的自主運作。相較於雲端綁定單一廠商的代理方案，Orca Bots 直接複用既有訂閱額度、以純文字檔保存身分與記憶，並透過 Git Worktree 隔離派工，解決多工協作、權限邊界與算力／配額管理的實務痛點。 [詳細重點整理] 1. 本機常駐機器人與事件驅動工作流    針對雲端代理綁定單一廠商與環境受限的痛點，Orca Bots 以免費開源形式在本地端運行，可串接 Slack、Linear、GitHub 與 CI 事件，也能依自然語言排程喚醒。    實務案例包含監控遠端 Mac 磁碟空間並搬移舊檔的 Disk Jockey，以及從錯誤調查範本延伸、能自動重現問題、修正並提交 PR 的 Scout。    關鍵概念：本地事件驅動代理 2. 持久化身分檔案與自主排程機制    區別於僅定時重跑固定提示詞的傳統自動化，機器人以本機資料夾內的純文字檔維持長期脈絡，包含定義定位與用途的 SOUL.md，以及累積經驗的 memory.md。    跨任務開新對",
+    "url": "/notes/orca-bots-own-machine"
+  },
+  {
     "id": "orca-bots-always-on-agents",
     "title": "Orca Bots：自架全年無休的數位同事",
     "category": "影片筆記",
