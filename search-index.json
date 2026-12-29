@@ -1,5 +1,25 @@
 [
   {
+    "id": "orca-software-factory-nine-bots",
+    "title": "用 Orca 與 9 個 AI Bot 打造軟體工廠",
+    "category": "影片筆記",
+    "tags": [
+      "軟體工廠",
+      "Orca Bots",
+      "角色邊界",
+      "跨模型審查",
+      "預檢排程"
+    ],
+    "description": "以 Orca 編排 9 個具備獨立角色與靈魂檔（SOUL.md）的 AI Bot，在單台 Mac 上建構端到端的本機軟體工廠，解決獨立開發者審查、測試與合併的流",
+    "quote": "💡閒置的工廠就是免費的工廠；真正決定自動化上限的不是模型有多聰明，而是驗證關卡有多誠實、脈絡有多精簡。",
+    "action": "🎯以 G-C-M 法則落地：先建誠實的驗證關卡，再配置跨家族審查與升級備援鏈，並從第一天量測 Token 與磁碟。",
+    "image": "/images/影片筆記/orca-software-factory-nine-bots.png",
+    "date": "2026-12-29",
+    "source_has_timestamps": true,
+    "body": "[核心摘要] 以 Orca 編排 9 個具備獨立角色與靈魂檔（SOUL.md）的 AI Bot，在單台 Mac 上建構端到端的本機軟體工廠，解決獨立開發者審查、測試與合併的流程瓶頸。透過跨模型家族審查、成本升級鏈、預檢排程與 Worktree 隔離，將早期 5 天 20.5 億 Token 與兩度塞爆硬碟的失控成本收斂為可觀測、可出貨的自動化管線。 [詳細重點整理] 1. 工廠化思維與 Orca 底層原語    單一代理加速寫碼後，真正的交付瓶頸轉向人工排程、審查、實機測試與合併。透過固定階段、驗證關卡與可追蹤軌跡，將「點子到上線」轉為可重現的流水線，並由不同模型家族擔任審查者以降低盲點。    Orca 以 Git Worktree 隔離並行代理，避免檔案互踩；核心基礎包含 .orca/bots/<name/SOUL.md 角色定義、支援預檢（precheck）的自動化排程，以及 CLI 協調指令（orca bot list、orca automations list、orca orchestration send）。    關鍵概念：工作流工廠化 2. 9 Bot 角色陣容與邊界規",
+    "url": "/notes/orca-software-factory-nine-bots"
+  },
+  {
     "id": "orca-bots-own-machine",
     "title": "Orca Bots：在自己電腦上常駐的 AI 機器人",
     "category": "影片筆記",
