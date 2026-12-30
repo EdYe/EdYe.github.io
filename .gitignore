@@ -6,6 +6,7 @@ raw-notes/*.png
 raw-notes/*.jpg
 raw-notes/*.jpeg
 raw-notes/*.md
+raw-notes/*.webp
 
 # Claude 本機權限快取（session 專屬）
 .claude/settings.local.json
