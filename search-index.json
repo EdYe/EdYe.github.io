@@ -1,5 +1,25 @@
 [
   {
+    "id": "how-to-hand-claude-code-bigger-work",
+    "title": "把更大的工作交給 Claude Code：12 個技巧",
+    "category": "AI筆記",
+    "tags": [
+      "Claude Code",
+      "自我驗證",
+      "對抗式審查",
+      "雲端代理",
+      "排程自動化"
+    ],
+    "description": "讓 Claude 有能力自行驗證它的工作成果。當你讓它能夠啟動應用程式、執行測試，並檢驗自己的論斷，它就不再只是修下一個 bug 的工具，而會成為能力強得多的問",
+    "quote": "💡不要只因為你認為 Claude 會失敗，就習慣性地縮小任務。提出完整的要求，然後一起找出極限。",
+    "action": "🎯完成大型任務後，找出一個你仍必須出手替 Claude 處理的地方並修正它，然後朝更大的目標前進。",
+    "image": "/images/AI筆記/how-to-hand-claude-code-bigger-work.jpg",
+    "date": "2026-12-30",
+    "source_has_timestamps": false,
+    "body": "一、12 個技巧的 4 階段實戰速查 1. 開工前：對齊意圖與拉高格局（技巧 2、3、4）    拉高任務層級（技巧 2）：不要只要求「修這一個 Bug」，而是提供完整現場資料（如整個 crash-reports/ 與 commit 對應），請它追查所有根因並修復，最後反問「若要你每週自動做這件事，還缺哪些權限？」作為後續串接 Connectors 的清單。    給目標與量化門檻，不寫死步驟（技巧 3）：給出明確且偏樂觀的可量測指標（例如「20,000 筆匯出壓在 100 ms 內、輸出不變且測試全過」），執行過程長時可用 /goal 評估達標與否；只有發布流程等敏感步驟才需要規定做法。    先讓 Claude 訪談你（技巧 4）：大型任務動工前，先要它讀完程式碼後「一次問一題、從影響設計的關鍵決策問起、每題附上最佳猜測」，不熟程式碼時先加做「盲點掃描（blind spot pass）」。開工後要求它持續維護 implementation-notes.md，記錄任何偏離共識的權宜決定。 2. 執行中：建立自我驗證與確定性護欄（技巧 1、5、6、7、8）    讓代理學會啟動並實測 ",
+    "url": "/notes/how-to-hand-claude-code-bigger-work"
+  },
+  {
     "id": "harness-engineering-full-course",
     "title": "Harness 完整課程：護欄比換模型更重要",
     "category": "影片筆記",
