@@ -1,5 +1,25 @@
 [
   {
+    "id": "harness-engineering-full-course",
+    "title": "Harness 完整課程：護欄比換模型更重要",
+    "category": "影片筆記",
+    "tags": [
+      "Harness Engineering",
+      "最小充分護欄",
+      "漸進式揭露",
+      "確定性 Hook",
+      "架構測試"
+    ],
+    "description": "在寫程式代理系統中，模型外圍的 harness（指示、工具、檢查與圍牆）對任務得分的影響幅度，往往大於單純更換模型；單獨改寫系統提示詞甚至可能拉低表現。透過分層",
+    "quote": "💡寧可要一個一定會執行的檢查，也不要 20 句寫得漂亮的話；每次第二次糾正同一件事，就該讓它留在儲存庫裡。",
+    "action": "🎯以 G-B-I 法則起步：結束前設測試關卡、阻擋無法復原的操作、只寫約 10 行不可猜測的規則。",
+    "image": "/images/影片筆記/harness-engineering-full-course.jpg",
+    "date": "2026-12-30",
+    "source_has_timestamps": true,
+    "body": "[核心摘要] 在寫程式代理系統中，模型外圍的 harness（指示、工具、檢查與圍牆）對任務得分的影響幅度，往往大於單純更換模型；單獨改寫系統提示詞甚至可能拉低表現。透過分層防禦、精簡上下文、確定性 hook 與架構測試，可將重複犯錯轉化為儲存庫內的永久護欄，解決聊天糾正無法跨 session 留存與錯誤擴散的問題。 [詳細重點整理] 1. 雙層 Harness 與四級防禦強度    代理系統可拆解為模型與 harness，其中內層由供應商掌握（如 Claude Code、Codex、Cursor 的系統提示詞與長對話管理），外層則存放在程式碼儲存庫中，由團隊自行建構。    面對重複犯錯，防禦手段分為告知（tell）、示範（show）、檢查（check）、阻擋（block）；強度遞增但僵化度也同步上升，應選用能守住底線的最弱機制（風格用告知、耗時錯誤用檢查、不可復原操作用阻擋）。    關鍵概念：最小充分護欄 2. 指示檔設計、漸進式揭露與可驗證性    AGENTS.md / CLAUDE.md 若塞入模型自行能讀出的專案描述，不僅成功率無顯著提升，還會使執行成本增加逾 20%；人",
+    "url": "/notes/harness-engineering-full-course"
+  },
+  {
     "id": "radical-surrender-anna-lembke",
     "title": "徹底臣服：放下控制與重置多巴胺",
     "category": "影片筆記",
