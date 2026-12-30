@@ -6,7 +6,7 @@ image: /images/影片筆記/5-truths-after-layoff.png
 category: 影片筆記
 tags: [裁員, 職場真相, 忠誠度, 個人品牌, 職涯規劃]
 description: '這部影片深刻揭露了現代企業冷酷的運作本質：即便擁有35年的高忠誠度與卓越表現，在公司眼中，員工往往只是試算表上的成本數字，提醒讀者應隨時保持警覺並建立自我價值。'
-quote: '他們需要你，直到他們不再需要你為止。(They need you until they don't need you anymore.)'
+quote: "他們需要你，直到他們不再需要你為止。(They need you until they don't need you anymore.)"
 action: '及早佈局，建立帶得走的個人品牌；如果你發現公司不尊重你的專業價值，應在還擁有競爭力時及早轉換環境。'
 source_has_timestamps: true
 ---

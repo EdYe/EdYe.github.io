@@ -5,7 +5,7 @@ image: /images/AI筆記/glean-enterprise-ai-search.jpeg
 category: AI筆記
 tags: [企業AI搜尋, 產品主導增長, 策略性聚焦, 企業知識摩擦, 創業信念]
 description: 'Arvind Jain 已是獨角獸公司 Rubric 的創辦人，卻因親眼目睹自家員工每天浪費大量時間無法找到公司內部資訊，決定從零打造 Glean——一個連結企業所有資料的 AI 搜尋系統，目前估值達 70 億美元。'
-quote: 'Don't become the person who kills your own idea.（信念，是創業者最後的護城河。）'
+quote: "Don't become the person who kills your own idea.（信念，是創業者最後的護城河。）"
 action: '企業 AI 轉型應優先整合現有最佳工具，並將資源集中在「讓 AI 理解你的企業情境」這個核心問題上。'
 source_has_timestamps: false
 ---

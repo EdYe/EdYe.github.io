@@ -5,7 +5,7 @@ image: /images/影片筆記/building-the-context-engine.jpeg
 category: 影片筆記
 tags: [Context Engine, 組織脈絡, 知識圖譜, 衝突解析, 個人化檢索]
 description: 'Context Engine（上下文引擎）是 AI 程式代理（Coding Agent）從「能產出程式碼」進化到「產出符合組織脈絡的正確程式碼」的關鍵缺口。'
-quote: 'Access doesn't equal understanding — 存取資料不等於理解資料。'
+quote: "Access doesn't equal understanding — 存取資料不等於理解資料。"
 action: '建立組織決策日誌（ADR），在 AI Agent 規劃階段附上歷史 PR 脈絡，手動扮演 Context Engine 角色感受差異。'
 source_has_timestamps: true
 ---

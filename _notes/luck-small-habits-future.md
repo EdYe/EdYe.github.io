@@ -8,7 +8,7 @@ description: '拆解運氣背後的神經科學與行為機制，說明運氣並
 quote: '💡運氣不是等來的天降橫財，而是把每一個微小選擇變成複利——當你敢於重新框定問題並善待身邊的人，你就是在替未來的自己鋪路。'
 action: '🎯以 S-F-R 法則轉移框架、發散聚焦、互惠並拉伸風險，從十分鐘小實驗重啟。'
 source_has_timestamps: false
-source_raw: Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future
+source_raw: "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future"
 ---
 ## [核心摘要]
 

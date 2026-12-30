@@ -310,7 +310,7 @@
       "操作可逆性"
     ],
     "description": "針對企業將 Agentic AI 推向逾萬名員工時「串接越多 MCP 反而越不可靠」的痛點，剖析工具重疊與語意歧義如何迅速侵蝕信任。透過 RBAC 過渡隔離、跨",
-    "quote": "💡不要急著為單一工具加冕成為贏家，而要由平台與領域團隊共同建立一套仲裁法典（Don''t crown a winner, build a code）。",
+    "quote": "💡不要急著為單一工具加冕成為贏家，而要由平台與領域團隊共同建立一套仲裁法典（Don't crown a winner, build a code）。",
     "action": "🎯從真實失敗案例建立 20-50 筆跨模型評測集，並在 CI 攔截新連接器的路由衝突。",
     "image": "/images/AI筆記/scaling-enterprise-ai-beyond-mcp.jpg",
     "date": "2026-12-04",

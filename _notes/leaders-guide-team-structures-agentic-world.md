@@ -5,7 +5,7 @@ image: /images/影片筆記/leaders-guide-team-structures-agentic-world.png
 category: 影片筆記
 tags: [沙漏型組織, 人才轉型, 治理框架, 經濟模型, AI代理]
 description: '此演講提出一套完整的 AI 代理世界組織框架，直面企業在導入 Agentic AI 時面臨的四大挑戰：經濟模型選擇、人才重塑、組織結構轉型、治理架構建立'
-quote: 'The companies that win in the next decade aren't the ones with the best AI. They're the ones with the best operating model around the AI.'
+quote: "The companies that win in the next decade aren't the ones with the best AI. They're the ones with the best operating model around the AI."
 action: '用 E-T-S-G-P-P 六步驟依序定義 AI 策略：經濟模型→人才配置→組織結構→治理機制→領域專家→初階人才管道'
 source_has_timestamps: true
 ---

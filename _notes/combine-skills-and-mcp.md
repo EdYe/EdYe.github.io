@@ -5,7 +5,7 @@ image: /images/AI筆記/combine-skills-and-mcp.jpeg
 category: AI筆記
 tags: [MCP, Skills系統, Context Gap, 安全防護, Eval驅動開發]
 description: 'MCP 給了 Agent 操作能力，但不給它「如何正確使用」的知識。Supabase 用真實的 Postgres 安全漏洞案例驗證：純 MCP 的 Agent 會繞過 Row Level Security 暴露資料，而加上 Skill 的 Agent 則能正確處理。'
-quote: 'The bottom line is not the context — it's the guidance.（瓶頸不是上下文的量，而是有沒有正確的指引。）'
+quote: "The bottom line is not the context — it's the guidance.（瓶頸不是上下文的量，而是有沒有正確的指引。）"
 action: '為核心產品撰寫一份 skill.md，將不可遺漏的安全規則直接內嵌，並指向最新設計文件連結，明確規範 Agent 操作順序。'
 source_has_timestamps: true
 ---

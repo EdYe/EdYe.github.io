@@ -1,5 +1,5 @@
 ---
-title: 'Agents Don't Do Standups：打造後工程師時代的研發組織'
+title: "Agents Don't Do Standups：打造後工程師時代的研發組織"
 date: 2026-05-17
 image: /images/AI筆記/agents-dont-do-standups.jpeg
 category: AI筆記
