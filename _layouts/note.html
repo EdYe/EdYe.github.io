@@ -15,6 +15,12 @@
     .note-body li { margin-bottom: 0.3rem; }
     .note-quote { background: #fffbec; border-left: 4px solid #f0c040;
       padding: 1rem 1.2rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0; }
+    /* 長文字自動換行，避免水平捲動；複製時仍是原文，不會多出換行 */
+    .note-body pre { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6;
+      background: #fff; border: 1px solid #e0e0d8; border-radius: 8px;
+      padding: 0.9rem 1.1rem; margin: 1rem 0; }
+    /* 樹狀圖、流程圖換行會錯位，維持原樣，只在區塊內捲動 */
+    .note-body pre.diagram { white-space: pre; overflow-x: auto; }
     .back-link { display: inline-block; margin-bottom: 1.5rem; color: #6c9bd2; text-decoration: none; }
   </style>
 </head>
@@ -45,5 +51,11 @@
       {{ content }}
     </div>
   </div>
+  <script>
+    // 含製表符號（─ │ ├ └ 等）的區塊視為圖
+    document.querySelectorAll('.note-body pre').forEach(pre => {
+      if (/[─-╿]/.test(pre.textContent)) pre.classList.add('diagram');
+    });
+  </script>
 </body>
 </html>
