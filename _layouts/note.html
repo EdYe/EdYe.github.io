@@ -9,7 +9,10 @@
     .note-page { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
     .note-image img { width: 100%; border-radius: 12px; margin-bottom: 1.5rem; }
     .note-meta { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; align-items: center; }
-    .note-body { line-height: 1.8; color: #444; }
+    .note-body { line-height: 1.8; color: #444; overflow-wrap: break-word; }
+    /* 圖片與表格不得撐寬頁面；過寬的表格在自身區塊內捲動 */
+    .note-body img { max-width: 100%; height: auto; }
+    .note-body table { display: block; max-width: 100%; overflow-x: auto; }
     .note-body h2 { margin: 1.5rem 0 0.5rem; color: #2c2c2c; }
     .note-body ul, .note-body ol { padding-left: 1.5rem; }
     .note-body li { margin-bottom: 0.3rem; }
@@ -44,7 +47,7 @@
     {% endif %}
 
     {% if page.quote %}
-    <blockquote class="note-quote">💡 {{ page.quote }}</blockquote>
+    <blockquote class="note-quote">💡 {{ page.quote | remove_first: "💡" | strip }}</blockquote>
     {% endif %}
 
     <div class="note-body">

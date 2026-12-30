@@ -167,7 +167,7 @@
           <div class="card-body">
             <h3 class="card-title">${n.title}</h3>
             <p class="card-desc">${n.description}</p>
-            ${n.quote ? `<blockquote class="card-quote">💡 ${n.quote}</blockquote>` : ''}
+            ${n.quote ? `<blockquote class="card-quote">💡 ${n.quote.replace(/^💡\s*/u, '')}</blockquote>` : ''}
             <div class="card-tags">
               ${(n.tags || []).map(t =>
                 `<span class="tag" onclick="filterByTag('${t}')">${t}</span>`
